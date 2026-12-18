@@ -33,7 +33,7 @@ El conjunto de datos no se provee en este repositorio pero puede descargarse des
 
 ## Herramientas / Tools
 - [R](https://www.R-project.org/) (version 4.5.3) / [Quarto](https://quarto.org/)
-- [Overleaf](https://www.overleaf.com/) / [LaTeX](https://www.latex-project.org/) / [BibTeX](https://www.bibtex.org/):
+- [Overleaf](https://www.overleaf.com/) / [LaTeX](https://www.latex-project.org/) / [BibTeX](https://www.bibtex.org/)
 
 **R packages / Paquetes de R**
 - [readxl](https://CRAN.R-project.org/package=readxl) / [tidyverse](https://www.tidyverse.org/) / [dlookr](https://CRAN.R-project.org/package=dlookr) / [naniar](https://CRAN.R-project.org/package=naniar) / [writexl](https://CRAN.R-project.org/package=writexl)
@@ -72,8 +72,10 @@ El conjunto de datos no se provee en este repositorio pero puede descargarse des
 ```bibtex
 @mastersthesis{garcia2026children,
   author = {García Sánchez, S.},
-  title  = {Children and young people's perceptions of the natural environment in England},
+  title   = {Children and young people's perceptions of the natural environment in {E}ngland},
   school = {Universidad Carlos III de Madrid},
-  year   = {2026}
+  address = {Madrid, Spain},
+  year   = {2026},
+  month   = jul
 }
 ```
